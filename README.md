@@ -162,11 +162,11 @@ cv::Mat draw_regions(
 
 | 序号 | 原始图像 | 识别结果 |
 | :---: | :---: | :---: |
-| 1 | <img src="test_imgs/img1.jpg" width="200" alt="img1"> | <img src="run_result/result1.jpg" width="200" alt="result1"> |
-| 2 | <img src="test_imgs/img2.jpg" width="200" alt="img2"> | <img src="run_result/result2.jpg" width="200" alt="result2"> |
-| 3 | <img src="test_imgs/img3.jpg" width="200" alt="img3"> | <img src="run_result/result3.jpg" width="200" alt="result3"> |
-| 4 | <img src="test_imgs/img4.jpg" width="200" alt="img4"> | <img src="run_result/result4.jpg" width="200" alt="result4"> |
-| 5 | <img src="test_imgs/img5.jpg" width="200" alt="img5"> | <img src="run_result/result5.jpg" width="200" alt="result5"> |
+| 1 | <img src="test_imgs/img1.jpg" width="400" alt="img1"> | <img src="run_result/result1.jpg" width="400" alt="result1"> |
+| 2 | <img src="test_imgs/img2.jpg" width="400" alt="img2"> | <img src="run_result/result2.jpg" width="400" alt="result2"> |
+| 3 | <img src="test_imgs/img3.jpg" width="400" alt="img3"> | <img src="run_result/result3.jpg" width="400" alt="result3"> |
+| 4 | <img src="test_imgs/img4.jpg" width="400" alt="img4"> | <img src="run_result/result4.jpg" width="400" alt="result4"> |
+| 5 | <img src="test_imgs/img5.jpg" width="400" alt="img5"> | <img src="run_result/result5.jpg" width="400" alt="result5"> |
 
 ### 结果标注说明
 
