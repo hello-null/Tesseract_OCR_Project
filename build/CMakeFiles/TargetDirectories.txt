@@ -1,0 +1,3 @@
+F:/temp/Tesseract_OCR_Project/build/CMakeFiles/OCRDemo.dir
+F:/temp/Tesseract_OCR_Project/build/CMakeFiles/ALL_BUILD.dir
+F:/temp/Tesseract_OCR_Project/build/CMakeFiles/ZERO_CHECK.dir
