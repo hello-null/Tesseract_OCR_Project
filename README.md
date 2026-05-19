@@ -191,8 +191,7 @@ cv::Mat draw_regions(
 ## 📚 参考资料
 
 - [Tesseract OCR GitHub](https://github.com/tesseract-ocr/tesseract)
-- [Tesseract 官方文档 - 提高识别质量](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html#rescaling)
-- [Tesseract 官方文档 - 图像处理](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html#image-processing)
+- [Tesseract 官方文档 - 提高识别质量](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html)
 ---
 
 ## 📄 许可证
